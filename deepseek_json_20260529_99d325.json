@@ -1,0 +1,261 @@
+{
+  "title": "Treaty-Compliant Munitions Disposal – New Global Technologies",
+  "interactiveVideo": {
+    "files": [
+      {
+        "path": "video.mp4",
+        "mime": "video/mp4",
+        "copyright": {
+          "license": "CC BY 4.0",
+          "author": "User provided",
+          "title": "Munitions disposal overview"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "path": "video.mp4",
+        "mime": "video/mp4"
+      }
+    ],
+    "poster": null,
+    "visuals": {
+      "controls": true,
+      "autoplay": false,
+      "fit": false
+    },
+    "startAt": 0,
+    "segments": [],
+    "actions": [
+      {
+        "type": "text",
+        "selector": {
+          "text": "Map shows treaty‑compliant nations only (CWC + Ottawa). Russia and China have ratified CWC but not Ottawa, but still use similar technologies for stockpile destruction."
+        },
+        "title": "Treaty compliance context",
+        "time": {
+          "h": 0,
+          "m": 1,
+          "s": 10,
+          "f": 0
+        }
+      },
+      {
+        "type": "table",
+        "selector": {
+          "table": {
+            "rows": [
+              ["Country", "Facility", "Status"],
+              ["USA", "Blue Grass Army Depot, KY", "Active"],
+              ["UK", "Porton Down", "Pilot"],
+              ["Japan", "Matsumoto Plant", "Active (legacy CW)"]
+            ]
+          }
+        },
+        "title": "Supercritical Water Oxidation (SCWO) facilities",
+        "time": {
+          "h": 0,
+          "m": 2,
+          "s": 0,
+          "f": 0
+        }
+      },
+      {
+        "type": "question",
+        "selector": {
+          "question": "Which treaty directly permits plasma arc treatment of landmine casings?",
+          "answers": [
+            "Ottawa Treaty (1997)",
+            "Geneva Protocol (1925)",
+            "UNCLOS (1982)",
+            "Nuclear Non-Proliferation Treaty (1968)"
+          ],
+          "correctAnswerIndex": 0,
+          "feedbackForCorrect": "Yes! Ottawa Treaty allows destruction of stockpiled landmines; plasma arc is an approved method.",
+          "feedbackForWrong": "No. The correct answer is Ottawa Treaty (1997), which explicitly permits mechanical and thermal destruction methods."
+        },
+        "title": "Quiz – Plasma arc compliance",
+        "time": {
+          "h": 0,
+          "m": 2,
+          "s": 50,
+          "f": 0
+        }
+      },
+      {
+        "type": "image",
+        "selector": {
+          "image": {
+            "path": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TEODOR_robot.jpg/800px-TEODOR_robot.jpg",
+            "mime": "image/jpeg",
+            "copyright": {
+              "license": "CC BY-SA 4.0",
+              "author": "Bundeswehr",
+              "title": "TEODOR disposal robot"
+            }
+          },
+          "title": "Robotic disassembly + AI sortation",
+          "text": "AI-powered robot identifies munition type, rotates to safe cutting position. Increases safety 10×. Systems like TITAN (US) and REPMAN (EU) are treaty-compliant."
+        },
+        "title": "Image: EOD robot",
+        "time": {
+          "h": 0,
+          "m": 3,
+          "s": 40,
+          "f": 0
+        }
+      },
+      {
+        "type": "text",
+        "selector": {
+          "text": "📄 **Further reading** – Biodegradation of RDX by *Rhodococcus* strains.\n[Open research article (TNO, Netherlands)](https://www.sciencedirect.com/science/article/abs/pii/S0167779917301186)"
+        },
+        "title": "Bioremediation research link",
+        "time": {
+          "h": 0,
+          "m": 4,
+          "s": 30,
+          "f": 0
+        }
+      },
+      {
+        "type": "summary",
+        "selector": {
+          "summaries": [
+            {
+              "text": "Cryofracture uses liquid nitrogen to make explosives brittle.",
+              "correct": true
+            },
+            {
+              "text": "It is banned under the Stockholm Convention.",
+              "correct": false
+            },
+            {
+              "text": "It can only be used for nuclear munitions.",
+              "correct": false
+            },
+            {
+              "text": "Active cryofracture facilities exist in Canada and Australia.",
+              "correct": true
+            }
+          ],
+          "overallFeedback": "Well done! Cryofracture is safe, treaty-compliant, and used for conventional munitions."
+        },
+        "title": "Summary: Cryofracture",
+        "time": {
+          "h": 0,
+          "m": 5,
+          "s": 15,
+          "f": 0
+        }
+      },
+      {
+        "type": "text",
+        "selector": {
+          "text": "🎥 **Watch**: Norwegian People’s Aid – Mobile containerised detonation chamber (UNMAS partner).\n[YouTube link (replace with actual short clip)](https://www.youtube.com/watch?v=example)"
+        },
+        "title": "Mobile disposal unit (video link)",
+        "time": {
+          "h": 0,
+          "m": 6,
+          "s": 45,
+          "f": 0
+        }
+      },
+      {
+        "type": "question",
+        "selector": {
+          "question": "What technology did the US and Finland use to destroy Syrian chemical agents at sea?",
+          "answers": [
+            "Open burning",
+            "Field Deployable Hydrolysis System (FDHS)",
+            "Deep sea dumping",
+            "Phytoremediation"
+          ],
+          "correctAnswerIndex": 1,
+          "feedbackForCorrect": "Correct! FDHS neutralises chemical agents on board the MV Cape Ray, compliant with the Chemical Weapons Convention.",
+          "feedbackForWrong": "Incorrect. Open burning and sea dumping are banned; phytoremediation is for soil. FDHS is the correct answer."
+        },
+        "title": "Quiz: Syrian CW destruction",
+        "time": {
+          "h": 0,
+          "m": 7,
+          "s": 15,
+          "f": 0
+        }
+      },
+      {
+        "type": "text",
+        "selector": {
+          "text": "**Laser Blade (Israel)** – 200 m standoff detonation of landmines, zero fragmentation. Compliant with Ottawa Treaty because no person manually triggers the mine."
+        },
+        "title": "Laser standoff detonation",
+        "time": {
+          "h": 0,
+          "m": 8,
+          "s": 15,
+          "f": 0
+        }
+      },
+      {
+        "type": "summary",
+        "selector": {
+          "summaries": [
+            {
+              "text": "Supercritical Water Oxidation (SCWO)",
+              "correct": true
+            },
+            {
+              "text": "Plasma arc",
+              "correct": true
+            },
+            {
+              "text": "Robotic AI sortation",
+              "correct": true
+            },
+            {
+              "text": "Bioremediation",
+              "correct": true
+            },
+            {
+              "text": "Cryofracture",
+              "correct": true
+            }
+          ],
+          "overallFeedback": "Excellent! All five are new, treaty-compliant disposal technologies in use globally."
+        },
+        "title": "Final recap – select all emerging technologies",
+        "time": {
+          "h": 0,
+          "m": 8,
+          "s": 55,
+          "f": 0
+        }
+      }
+    ],
+    "l10n": {
+      "interaction": "Interaction",
+      "continue": "Continue",
+      "videoLoading": "Video loading...",
+      "noVideo": "Your browser does not support this video.",
+      "and": "and",
+      "showSolutions": "Show solutions",
+      "retry": "Retry",
+      "summary": "Summary",
+      "summaryScore": "Score: @score of @total",
+      "tryAgain": "Try again",
+      "labelJump": "Jump to",
+      "labelEmbed": "Embed code",
+      "labelDownload": "Download",
+      "labelFullscreen": "Fullscreen",
+      "close": "Close",
+      "confirmCheck": "Are you sure?",
+      "confirmHeader": "Confirm action",
+      "cancel": "Cancel",
+      "dialogWarning": "Warning",
+      "noSupports": "Interactive video not supported",
+      "bookmark": "Bookmark",
+      "tableOfContents": "Table of contents"
+    }
+  }
+}
